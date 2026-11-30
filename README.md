@@ -20,6 +20,12 @@ I build Telegram bots, backends and web apps that solve concrete problems for lo
   - Email: Resend adapter behind a notification interface
   - Status: Active
 
+- **[Prompt Library](https://github.com/tokeniyi/prompt-library)**
+  - Curated, growing collection of reusable prompts for AI tools
+  - Covers software development, AI/ML, research, learning, automation, writing and productivity
+  - Focus: Organized, reusable prompts with clear usage guidance and quality guidelines
+  - Status: Active
+
 - **[Biblical E-commerce Website](https://github.com/tokeniyi/Biblical-E-commerce-website)**
   - Full-stack e-commerce platform
   - Tech: TypeScript, Next.js, NestJS, PostgreSQL, Prisma
@@ -104,4 +110,4 @@ Feel free to reach out by email to discuss projects, software development, colla
 
 ---
 
-_Last updated: 2026-11-16_
+_Last updated: 2026-11-30_
